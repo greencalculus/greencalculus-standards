@@ -1,19 +1,20 @@
 cff-version: 1.2.0
-message: "If you use this standards mapping, please cite it as below."
+message: "To cite one standard, use its page on greencalculus.com/standards. To cite these notes, use this."
 type: dataset
-title: "GreenCalculus Standards Mapping"
+title: "GreenCalculus Standards Notes"
 abstract: >
-  An open mapping between the global greenhouse-gas accounting standards and the
-  calculations that implement them — GHG Protocol Corporate and Scope 3, the Land
-  Sector and Removals Guidance (2026), IPCC AR6 GWP-100, ISO 14064-1, CSRD/ESRS
-  E1, SBTi near-term and net-zero, PCAF financed emissions, and the DEFRA/DESNZ
-  conversion factors. Each entry names the clause or table it implements, so a
-  reported figure can be traced to the standard that governs it.
+  Short notes on the carbon accounting standards behind GreenCalculus calculators:
+  the GHG Protocol family, IPCC AR6 warming potentials, ISO 14064-1, 14067 and
+  14040/44, EN 15978, CSRD ESRS E1, TCFD, SBTi, RE100, the EU F-Gas Regulation
+  and the UK government conversion factors. Each gives the edition in force and
+  links to the publisher.
 authors:
   - family-names: Say
     given-names: Jeremiah
+    orcid: "https://orcid.org/0009-0009-2025-7691"
     affiliation: "GreenCalculus"
-date-released: "2026-06-20"
+version: "2026-12-18"
+date-released: "2026-12-18"
 url: "https://greencalculus.com/standards/"
 repository-code: "https://github.com/greencalculus/greencalculus-standards"
 license: CC-BY-4.0
@@ -25,6 +26,5 @@ keywords:
   - SBTi
   - ISO 14064
   - IPCC AR6
-  - PCAF
   - carbon accounting
   - standards mapping
